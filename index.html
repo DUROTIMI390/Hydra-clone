@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hydra</title>
+    <style>
+        *{
+            margin: 0;
+    
+        }
+        body{
+            background-color:#262235 ;
+            color: white;
+        }nav{
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 20px 50px;
+            margin-bottom: 30px;
+            margin-top: 10px;
+        }.logo-icons{
+            display: flex;
+            align-items: center;
+        }
+        nav .nav-text{
+            display: flex;
+            gap: 2rem;
+            color: white;
+            font-size: x-small;
+        }.contact-us{
+            background: transparent;
+            color: rgb(232, 228, 228);
+            border-color: white ,solid 1rem;
+            border-width: 2px;
+            border: solid rgb(228, 225, 225);
+            font-weight: 600;
+        }.join-hydra{
+            background: linear-gradient(to right, #8176af, #c0b7e8);
+            color:black;
+            font-weight: 600;
+        }
+        .content{
+            display: flex;
+            justify-content: space-evenly;
+        }
+        button{
+            padding: 10px 30px;
+            border-radius: 20px;
+            padding: 10px 30px;
+            border: none;
+            font-weight: 600;
+            background: linear-gradient(to right, #8176af, #c0b7e8);
+            font-size: x-small;
+        }
+        .btn-container{
+            display: flex;
+            gap: 2rem;
+             align-items: center;
+        }
+        span {
+        background-clip: text;
+        background: linear-gradient(to right, #c0b7e8, #8176af);
+        color: transparent;
+        -webkit-background-clip: text;
+      }
+      .p-text{
+        font-weight: lighter;
+        margin-top: 1rem;
+        margin-bottom: 3rem;
+      }
+      .hero-img{
+        width: 350px;
+      }
+      h2{
+        font-size: 45px;
+      }
+      .text-section{
+        display: flex;
+        justify-content: space-around;
+        margin-top: 2rem;
+        align-items: center;
+      }
+      h3{
+        font-size: x-large;
+        font-style: normal;
+      }
+      .hydra{
+        font-weight: lighter;
+        color: rgb(196, 196, 196);
+        font-size: large;
+
+      }
+      @media screen and (min-width: 250px) and (max-width: 600px) {
+        .content {
+          display: flex;
+          flex-direction: column-reverse;
+        }
+        .hero-img{
+            width: 200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        h2{
+            font-size: 30px;
+            text-align: center;
+            margin-top: 2rem;
+            margin-bottom: 2rem;
+        }
+        .p-text.arrow{
+            display: none;
+      }
+      button{
+        margin: auto;
+        margin-right: auto;
+        width: 70%;
+        padding: 15px 0;
+      }
+    }
+    </style>
+</head>
+<body>
+  <nav>
+    <div class="logo-icons">
+      <img src="images/Frame.png" alt="Hydra Logo" width="80px">
+      <img src="images/Frame.svg" alt="Hydra Icon" width="50px">
+    </div>
+    <div class="nav-text">
+      <span class="nav-text">ABOUT</span>
+      <span class="nav-text">SERVICES</span>
+      <span class="nav-text">TECHNOLOGIES</span>
+      <span class="nav-text">HOW TO</span>
+    </div>
+    <div class="btn-container">
+      <button class="contact-us">CONTACT US</button>
+      <button class="join-hydra">JOIN HYDRA</button>
+  </nav>
+<div class="content">
+    <div class="text-content">
+    <h2 ><span>Dive</span> 
+        into The Depths <br>
+        of <span>Virtual Reality</span></h2>
+      <p class="p-text">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, <br />
+          sed do eiusmod tempor incididunt ut labore et dolore <br />
+          nisl tincidunt eget. Lectus mauris eros in vitae . <br />
+        </p>
+        <div class="btn-container">
+         <button>BUILD YOUR WORLD</button>
+         <img class="arrow" src="images/shape.svg" alt="" srcset="" width="40px">
+        </div>
+    </div>
+            <img class="hero-img" src="images/Mask group.png" alt="Mask Group">
+      
+</div>
+<div  class="text-section">
+        <div class="text-cont">
+        <h3>INTRODUCTION</h3>
+        <div class="btn-container">
+          <h3 class="hydra vr">TO HYDRA VR</h3>
+          <img class="text-cont-arrow" src="images/Component 1.svg" alt="Component 1" width="90px" align-items="center">
+        </div>
+        </div>
+
+        <p class="p-text" font-size="x-small">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit,<br />
+          sed do eiusmod tempor incididunt ut labore et dolore <br />
+          nisl tincidunt eget. Lectus mauris eros in vitae . <br />
+        </p> 
+</div>
+</body>
+</html>
